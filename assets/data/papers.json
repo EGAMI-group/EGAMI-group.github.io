@@ -3,8 +3,33 @@
     "This file is generated automatically by the ADS update workflow.",
     "Do not edit the papers array by hand; edit people.json to update the group roster instead."
   ],
-  "generatedAt": "2026-12-01T01:20:29.826Z",
+  "generatedAt": "2026-12-08T01:29:50.782Z",
   "papers": [
+    {
+      "title": "Reconciling mean free path measurements from Ly-continuum profile and Ly$α$ forest at the end of reionization",
+      "authors": [
+        "Gaikwad, Prakash",
+        "Haehnelt, Martin G.",
+        "Bolton, James S.",
+        "Zhu, Yongda",
+        "Becker, George D.",
+        "Satyavolu, Sindhu",
+        "Kulkarni, Girish",
+        "Asthana, Shikhar"
+      ],
+      "year": "2026",
+      "date": "2026-12-01",
+      "type": "Preprint",
+      "members": [
+        "Yongda Zhu"
+      ],
+      "groupAuthorPositions": [
+        4
+      ],
+      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026arXiv261202601G/abstract",
+      "arxivUrl": "https://arxiv.org/abs/2612.02601",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2612.02601"
+    },
     {
       "title": "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity",
       "authors": [
@@ -85,6 +110,7 @@
         66
       ],
       "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026ApJ..1012..226P/abstract",
+      "arxivUrl": "https://arxiv.org/abs/2602.20247",
       "doiUrl": "https://doi.org/10.3847/1538-4357/aeb37e"
     },
     {
@@ -156,6 +182,77 @@
       "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026MNRAS.552g1817L/abstract",
       "arxivUrl": "https://arxiv.org/abs/2601.08693",
       "doiUrl": "https://doi.org/10.1093/mnras/stag1817"
+    },
+    {
+      "title": "Constraining the end of reionization with high-order Lyman-series absorption",
+      "authors": [
+        "Hashemi, Seyedazim",
+        "Becker, George D.",
+        "Zhu, Yongda",
+        "Bolton, James S.",
+        "Hong, Hui"
+      ],
+      "year": "2026",
+      "date": "2026-11-01",
+      "type": "Preprint",
+      "members": [
+        "Yongda Zhu"
+      ],
+      "groupAuthorPositions": [
+        3
+      ],
+      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026arXiv261137928H/abstract",
+      "arxivUrl": "https://arxiv.org/abs/2611.37928",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2611.37928"
+    },
+    {
+      "title": "Excess Broadband Lyman-Series Opacity in Deep JWST/NIRCam Imaging: Constraints on Galaxy-associated HI Absorption",
+      "authors": [
+        "Zhu, Yongda",
+        "Egami, Eiichi",
+        "Rieke, Marcia J.",
+        "Keating, Laura C.",
+        "Cain, Christopher",
+        "Fan, Xiaohui",
+        "Becker, George D.",
+        "Bunker, Andrew J.",
+        "Sun, Fengwu",
+        "D'Aloisio, Anson",
+        "Moreno, Esteban",
+        "Bolton, James S.",
+        "D'Odorico, Valentina",
+        "Eisenstein, Daniel J.",
+        "Fudamoto, Yoshinobu",
+        "Haehnelt, Martin G.",
+        "Hainline, Kevin",
+        "Hashemi, Seyedazim",
+        "Ji, Zhiyuan",
+        "Kulkarni, Girish",
+        "Lin, Xiaojing",
+        "Ma, Zheng",
+        "Pudoka, Maria",
+        "Rieke, George H.",
+        "Rinaldi, Pierluigi",
+        "Robertson, Brant",
+        "Willmer, Christopher N. A.",
+        "Wu, Yunjing",
+        "Zhang, Junyu"
+      ],
+      "year": "2026",
+      "date": "2026-11-01",
+      "type": "Preprint",
+      "members": [
+        "Yongda Zhu"
+      ],
+      "groupAuthorPositions": [
+        1,
+        2,
+        22,
+        29
+      ],
+      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026arXiv261137790Z/abstract",
+      "arxivUrl": "https://arxiv.org/abs/2611.37790",
+      "doiUrl": "https://doi.org/10.48550/arXiv.2611.37790"
     },
     {
       "title": "Why a Multi-Cycle Treasury Program is Essential to Maximize JWST's Scientific Contributions to Galaxy Formation",
@@ -3554,87 +3651,6 @@
       "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026arXiv260224162R/abstract",
       "arxivUrl": "https://arxiv.org/abs/2602.24162",
       "doiUrl": "https://doi.org/10.48550/arXiv.2602.24162"
-    },
-    {
-      "title": "Little Red Dots: One Photometric Tag Concealing Diverse Spectroscopic Flavors of Massive Star Formation and Black Hole Activity",
-      "authors": [
-        "Pérez-González, Pablo G.",
-        "Barro, Guillermo",
-        "Carniani, Stefano",
-        "D'Eugenio, Francesco",
-        "Rieke, George H.",
-        "Tripodi, Roberta",
-        "Bunker, Andrew J.",
-        "Ji, Xihan",
-        "Marques-Chaves, Rui",
-        "Schaerer, Daniel",
-        "Venturi, Giacomo",
-        "Arévalo-González, Flor",
-        "Arribas, Santiago",
-        "Rinaldi, Pierluigi",
-        "Rodríguez Del Pino, Bruno",
-        "Witstok, Joris",
-        "Bhatawdekar, Rachana",
-        "Boogaard, Leindert A.",
-        "Charlot, Stephane",
-        "Chevallard, Jacopo",
-        "Costantin, Luca",
-        "Curti, Mirko",
-        "Curtis-Lake, Emma",
-        "Daddi, Emanuele",
-        "Davis, Kelcey",
-        "Dickinson, Mark",
-        "Donnan, Callum T.",
-        "Donnan, Fergus R.",
-        "Dunlop, James S.",
-        "Eisenstein, Daniel J.",
-        "Ferguson, Henry C.",
-        "Fernández Aranda, Román",
-        "Finkelstein, Steven L.",
-        "Fujimoto, Seiji",
-        "Gandolfi, Giovanni",
-        "Giavalisco, Mauro",
-        "Grogin, Norman A.",
-        "Hamed, Mahmoud",
-        "Hirschmann, Michaela",
-        "Kartaltepe, Jeyhan S.",
-        "Kocevski, Dale D.",
-        "Leung, Gene C. K.",
-        "Lofaro, Cristina M.",
-        "Lucas, Ray A.",
-        "McLeod, Derek J.",
-        "Melinder, Jens",
-        "Östlin, Goran",
-        "Papovich, Casey",
-        "Pentericci, Laura",
-        "Pérez-Díaz, Borja",
-        "Rieke, Marcia",
-        "Scholtz, Jan",
-        "Somerville, Rachel S.",
-        "Stanton, Thomas M.",
-        "Stevenson, Struan D.",
-        "Shivaei, Irene",
-        "Tacchella, Sandro",
-        "Trump, Jonathan R.",
-        "Übler, Hannah",
-        "Wang, Xin",
-        "Williams, Christina C.",
-        "Willmer, Christopher N. A.",
-        "Yung, L. Y. Aaron",
-        "Zhu, Yongda"
-      ],
-      "year": "2026",
-      "date": "2026-02-01",
-      "type": "Preprint",
-      "members": [
-        "Yongda Zhu"
-      ],
-      "groupAuthorPositions": [
-        64
-      ],
-      "adsUrl": "https://ui.adsabs.harvard.edu/abs/2026arXiv260220247P/abstract",
-      "arxivUrl": "https://arxiv.org/abs/2602.20247",
-      "doiUrl": "https://doi.org/10.48550/arXiv.2602.20247"
     },
     {
       "title": "ALMA and JWST Identification of Faint Dusty Star-forming Galaxies up to z ∼ 8 and Their Connection with Other Galaxy Populations",
